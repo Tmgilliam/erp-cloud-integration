@@ -1,0 +1,9 @@
+pandas>=2.0.0
+pyarrow>=14.0.0
+pyodbc>=5.0.0
+sqlalchemy>=2.0.0
+azure-storage-blob>=12.19.0
+fastapi>=0.109.0
+uvicorn>=0.27.0
+pydantic>=2.5.0
+python-dotenv>=1.0.0
